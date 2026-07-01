@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SwiftGo Mobile UI</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="showcase" aria-label="SwiftGo mobile UI screens">
+      <section class="phone screen-home" aria-label="Screen 1 Home">
+        <header class="topbar">
+          <div class="brand"><span class="logo-mark"></span>SwiftGo</div>
+          <button class="pill-btn">Get Started</button>
+        </header>
+
+        <button class="location-row"><span>Deliver to</span><strong>Downtown District</strong><i>⌄</i></button>
+        <label class="search-bar"><span>⌕</span><input type="search" placeholder="Search rides, meals, stores" /></label>
+
+        <div class="shortcut-grid">
+          <button><i>↗</i><span>Ride</span></button>
+          <button><i>◒</i><span>Food</span></button>
+          <button><i>▣</i><span>Delivery</span></button>
+          <button><i>◼</i><span>Mart</span></button>
+          <button><i>✚</i><span>Health</span></button>
+          <button><i>◌</i><span>Wallet</span></button>
+          <button><i>⚡</i><span>EV Rental</span></button>
+          <button><i>◆</i><span>Business</span></button>
+        </div>
+
+        <section class="promo-banner">
+          <div>
+            <span>Today only</span>
+            <h2>50% OFF</h2>
+            <p>On your next city ride.</p>
+          </div>
+          <button>Claim</button>
+        </section>
+
+        <section>
+          <h3 class="section-title">Keep Discovering</h3>
+          <div class="scroll-row">
+            <article class="discover-card">
+              <img src="assets/healthy-food.png" alt="Healthy food recommendation" />
+              <div><strong>Healthy food recommendation</strong><span>Fresh bowls in 20 min</span></div>
+            </article>
+            <article class="discover-card">
+              <img src="assets/ev-fleet.png" alt="Premium EV fleet" />
+              <div><strong>Premium EV fleet</strong><span>Silent rides, clean energy</span></div>
+            </article>
+          </div>
+        </section>
+
+        <nav class="bottom-nav five">
+          <a class="active">Home</a>
+          <a>Activity</a>
+          <button class="center-action">＋</button>
+          <a>Messages</a>
+          <a>Account</a>
+        </nav>
+
+        <footer class="footer dense">
+          <div class="footer-links">
+            <a>About</a><a>Press Kit</a><a>Careers</a><a>Privacy Policy</a><a>Terms</a><a>Cookie Settings</a><a>Contact</a><a>Global Sitemap</a>
+          </div>
+          <div class="socials"><span>X</span><span>in</span><span>◎</span></div>
+          <small>Copyright © 2026 SwiftGo</small>
+        </footer>
+      </section>
+
+      <section class="phone screen-ride" aria-label="Screen 2 Ride Booking">
+        <div class="map-panel">
+          <header class="map-header">
+            <div class="brand"><span class="logo-mark"></span>SwiftGo</div>
+            <div class="header-icons"><button>◔</button><span class="avatar"></span></div>
+          </header>
+          <div class="map-path"></div>
+          <div class="floating-actions"><button>⌖</button><button>＋</button><button>−</button></div>
+        </div>
+
+        <section class="booking-sheet">
+          <label class="input-row"><span class="dot pickup"></span><input value="Current location" aria-label="Pickup location" /></label>
+          <label class="input-row"><span class="dot drop"></span><input value="Where to?" aria-label="Destination" /></label>
+          <h2>Select Ride</h2>
+          <div class="ride-scroll">
+            <article class="ride-card active"><i>▱</i><strong>Economy</strong><span>$12.40</span></article>
+            <article class="ride-card"><i>▰</i><strong>Swift XL</strong><span>$18.90</span></article>
+          </div>
+          <div class="method-row"><span>Wallet</span><strong>•••• 2488</strong></div>
+          <div class="promo-badge">Promo applied: SWIFT50</div>
+          <button class="primary-btn">Book SwiftGo</button>
+        </section>
+
+        <nav class="bottom-nav four">
+          <a class="active">Ride</a><a>Explore</a><a>Activity</a><a>Account</a>
+        </nav>
+      </section>
+
+      <section class="phone screen-confirm" aria-label="Screen 3 Ride Confirmation">
+        <div class="full-map">
+          <button class="back-btn">‹</button>
+          <div class="map-path tall"></div>
+        </div>
+        <section class="booking-sheet confirm-sheet">
+          <div class="route-details">
+            <p><span class="dot pickup"></span><strong>22 Market Street</strong></p>
+            <p><span class="dot drop"></span><strong>Central Station</strong></p>
+          </div>
+          <div class="tabs"><button class="active">Transport</button><button>Delivery</button><button>Priority</button></div>
+          <div class="option-list">
+            <article><span>▱</span><div><strong>Swift Economy</strong><small>4 min away</small></div><b>$12.40</b></article>
+            <article><span>▰</span><div><strong>Swift XL</strong><small>6 seats</small></div><b>$18.90</b></article>
+            <article><span>⚡</span><div><strong>Swift Bike</strong><small>Fast solo trip</small></div><b>$7.20</b></article>
+          </div>
+          <div class="method-row"><span>Wallet</span><strong>$284.20</strong></div>
+          <button class="primary-btn">Book SwiftGo</button>
+        </section>
+        <footer class="footer overlay">
+          <div class="footer-links"><a>About</a><a>Careers</a><a>Privacy Policy</a><a>Terms</a><a>Contact</a></div>
+          <div class="socials"><span>X</span><span>in</span><span>◎</span></div>
+        </footer>
+      </section>
+
+      <section class="phone screen-food" aria-label="Screen 4 Food Delivery">
+        <header class="topbar">
+          <div class="brand"><span class="logo-mark"></span>SwiftGo</div>
+          <button class="pill-btn">Get Started</button>
+        </header>
+        <button class="location-row"><span>Delivery address</span><strong>14 Aurora Lane</strong><i>⌄</i></button>
+        <label class="search-bar"><span>⌕</span><input type="search" placeholder="Search restaurants or dishes" /></label>
+        <div class="chips"><button>Beverages</button><button>Instant Food</button></div>
+
+        <section>
+          <h3 class="section-title">Free Delivery</h3>
+          <div class="restaurant-list">
+            <article><div class="food-thumb grill"></div><strong>The Urban Grill</strong><span>Steaks • 25 min</span></article>
+            <article><div class="food-thumb sushi"></div><strong>Sakura Sushi</strong><span>Japanese • 30 min</span></article>
+            <article><div class="food-thumb garden"></div><strong>Green Garden</strong><span>Healthy • 18 min</span></article>
+          </div>
+        </section>
+
+        <section>
+          <h3 class="section-title">Explore Near You</h3>
+          <div class="map-card">
+            <div class="map-path small"></div>
+            <button class="primary-btn small-btn">Explore Map</button>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <div class="footer-links"><a>About</a><a>Press Kit</a><a>Careers</a><a>Privacy Policy</a><a>Terms</a><a>Contact</a></div>
+        </footer>
+      </section>
+
+      <section class="phone screen-wallet" aria-label="Screen 5 Digital Wallet">
+        <header class="topbar">
+          <div class="brand"><span class="logo-mark"></span>SwiftGo</div>
+          <button class="pill-btn">Get Started</button>
+        </header>
+        <div class="title-row"><h1>Digital Wallet</h1><div class="header-icons"><button>◔</button><span class="avatar"></span></div></div>
+        <section class="balance-card">
+          <span>Total Balance</span>
+          <strong>$2,486.72</strong>
+          <div><p>Swift Points<b>18,420</b></p><p>Monthly Limit<b>$5,000</b></p></div>
+        </section>
+        <div class="action-grid four-cards">
+          <button>Top Up</button><button>Send</button><button>Request</button><button>Pay</button>
+        </div>
+        <section class="info-card"><h3>Recent Transactions</h3><p>Swift Ride - $12.40</p><p>Green Garden - $24.10</p></section>
+        <section class="info-card"><h3>Payment Methods</h3><p>Swift Wallet • Visa • Apple Pay</p></section>
+        <section class="info-card"><h3>Spending Analysis</h3><div class="bar-chart"><i></i><i></i><i></i><i></i><i></i></div></section>
+        <section class="info-card security"><h3>Security</h3><p>Two-Factor Authentication</p><button>Enabled</button></section>
+        <footer class="footer columns">
+          <div><strong>Product</strong><a>Ride</a><a>Food</a><a>Wallet</a></div>
+          <div><strong>Company</strong><a>About</a><a>Careers</a><a>Press</a></div>
+          <div><strong>Legal</strong><a>Privacy</a><a>Terms</a><a>Cookies</a></div>
+        </footer>
+      </section>
+
+      <section class="phone screen-safety" aria-label="Screen 6 Safety Center">
+        <header class="topbar">
+          <div class="brand"><span class="logo-mark"></span>SwiftGo</div>
+          <button class="pill-btn">Get Started</button>
+        </header>
+        <h1 class="page-title">Safety Center</h1>
+        <section class="sos-card"><strong>Emergency SOS</strong><button>Hold SOS</button></section>
+        <section class="info-card trip"><h3>Share My Trip</h3><div class="mini-map"><div class="map-path tiny"></div></div></section>
+        <section class="info-card"><h3>Verified Drivers</h3><p>Identity checked before every trip.</p></section>
+        <section class="info-card"><h3>24/7 Safety Line</h3><p>Live help anytime, anywhere.</p></section>
+        <section class="info-card"><h3>Full Coverage</h3><p>Insurance active from pickup to drop-off.</p></section>
+        <section class="info-card"><h3>Trusted Contacts</h3><p>Share status with selected contacts.</p></section>
+        <section class="accordion">
+          <h3>Common Questions</h3>
+          <details open><summary>How does SOS work?</summary><p>It alerts emergency support with your live trip context.</p></details>
+          <details><summary>Can contacts track my ride?</summary><p>Only when you choose to share a trip.</p></details>
+        </section>
+        <section class="commitment-card"><strong>Safety Commitment</strong><p>Every SwiftGo trip is built around verified people, protected routes, and rapid support.</p></section>
+        <footer class="footer columns">
+          <div><strong>Platform</strong><a>Ride</a><a>Food</a><a>Business</a></div>
+          <div><strong>Legal</strong><a>Privacy</a><a>Terms</a><a>Insurance</a></div>
+          <div><strong>Connect</strong><a>Contact</a><a>Press</a><a>Social</a></div>
+        </footer>
+      </section>
+
+      <section class="phone screen-about" aria-label="Screen 7 About">
+        <header class="topbar triple">
+          <div class="brand"><span class="logo-mark"></span>SwiftGo</div>
+          <a>Sign In</a>
+          <button class="pill-btn">Get Started</button>
+        </header>
+        <section class="about-hero"><h1>Moving Cities Forward</h1></section>
+        <section class="image-card mission">
+          <img src="assets/futuristic-city.png" alt="Futuristic city" />
+          <div><h2>Mission</h2><p>Connect every urban journey through clean, reliable mobility.</p></div>
+        </section>
+        <section class="info-card"><h3>Story</h3><p>SwiftGo began as a simpler way to move, eat, pay, and discover the city from one trusted app.</p></section>
+        <section class="stats-grid">
+          <div><strong>1.8B</strong><span>Global Commutes</span></div>
+          <div><strong>420</strong><span>Active Cities</span></div>
+          <div><strong>99.99%</strong><span>Uptime</span></div>
+          <div><strong>2.4M t</strong><span>CO₂ Saved</span></div>
+        </section>
+        <section class="info-card"><h3>Future vision</h3><p>Autonomous, electric, and shared systems that make every city feel closer.</p></section>
+        <img class="wide-image" src="assets/futuristic-city.png" alt="Large futuristic city" />
+        <section class="cta-card"><button>Become a Partner</button><button>Download Press Kit</button></section>
+        <footer class="footer newsletter">
+          <label><span>Newsletter</span><input placeholder="Email address" /></label>
+          <div class="footer-links"><a>About</a><a>Careers</a><a>Privacy</a><a>Terms</a><a>Contact</a></div>
+        </footer>
+      </section>
+
+      <section class="phone screen-login" aria-label="Screen 8 Login">
+        <header class="topbar">
+          <div class="brand"><span class="logo-mark"></span>SwiftGo</div>
+        </header>
+        <section class="auth-card">
+          <div class="toggle"><button class="active">Sign In</button><button>Join Now</button></div>
+          <h1>Welcome Back</h1>
+          <label>Email<input type="email" placeholder="you@swiftgo.app" /></label>
+          <label>Password<input type="password" placeholder="••••••••" /></label>
+          <button class="primary-btn">Enter Dashboard</button>
+          <a class="forgot">Forgot Password</a>
+          <div class="divider"><span>OR SECURE CONNECT</span></div>
+          <button class="oauth">Google login</button>
+          <button class="oauth">Apple login</button>
+          <p class="terms">By continuing, you agree to SwiftGo Terms and Privacy.</p>
+        </section>
+        <footer class="footer columns">
+          <div><strong>Navigation</strong><a>Home</a><a>Ride</a><a>Wallet</a></div>
+          <div><strong>Company</strong><a>About</a><a>Careers</a><a>Contact</a></div>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
