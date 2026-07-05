@@ -1,10 +1,10 @@
 import { auth } from "@/auth";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { NotificationsClient } from "@/components/features/notifications-client";
+import { PageHeader } from "@/components/shared/page-header";
 
 async function getUserNotifications(userId: string) {
-  const supabase = createAdminClient();
-  const { data, error } = await supabase
+  const { data, error } = await createAdminClient()
     .from("notifications")
     .select("*")
     .eq("user_id", userId)
@@ -16,19 +16,16 @@ async function getUserNotifications(userId: string) {
 
 export default async function NotificationsPage() {
   const session = await auth();
-  const notifications = await getUserNotifications(session!.user.id).catch(
-    () => []
-  );
+  const notifications = await getUserNotifications(session!.user.id).catch(() => []);
   const unread = notifications.filter((n) => !n.read).length;
 
   return (
-    <div className="mx-auto max-w-xl space-y-6">
-      <div>
-        <h1 className="text-3xl font-black">Notifications</h1>
-        <p className="mt-1 text-sm text-muted">
-          {notifications.length} total · {unread} unread
-        </p>
-      </div>
+    <div className="pb-6">
+      <PageHeader
+        title="Notifications"
+        subtitle={`${notifications.length} total · ${unread} unread`}
+        backHref="/profile"
+      />
       <NotificationsClient notifications={notifications} />
     </div>
   );

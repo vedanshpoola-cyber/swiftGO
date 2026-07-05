@@ -44,7 +44,7 @@ export const orderSchema = z.object({
 export const walletActionSchema = z.object({
   type: z.enum(["top_up", "send", "request", "payment", "refund"]),
   amount: z.number().positive(),
-  description: z.string().min(2)
+  description: z.string().min(1).default("Transaction")
 });
 
 export const emergencyContactSchema = z.object({

@@ -18,8 +18,10 @@ export async function POST(request: Request) {
   if ("error" in auth) return auth.error;
 
   try {
-    const payload = walletActionSchema.parse(await request.json());
-    return ok(await applyWalletTransaction(auth.userId, payload), { status: 201 });
+    const body = await request.json();
+    const payload = walletActionSchema.parse(body);
+    const result = await applyWalletTransaction(auth.userId, payload);
+    return ok(result, { status: 201 });
   } catch (error) {
     return fail(error);
   }

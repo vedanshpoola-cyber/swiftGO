@@ -20,7 +20,7 @@ export default async function AdminLayout({ children }: { children: React.ReactN
     .eq("id", session.user.id)
     .single();
 
-  if (user?.role !== "admin") redirect("/dashboard");
+  if (user?.role !== "admin") redirect("/home");
 
   return (
     <div className="flex h-screen overflow-hidden bg-[#121212] text-foreground">

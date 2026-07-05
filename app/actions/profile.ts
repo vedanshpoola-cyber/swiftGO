@@ -5,7 +5,7 @@ import { auth } from "@/auth";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { profileSchema } from "@/lib/validation/schemas";
 
-export async function updateProfileAction(_: unknown, formData: FormData) {
+export async function updateProfileAction(formData: FormData) {
   const session = await auth();
   if (!session?.user?.id) {
     return { ok: false, message: "Unauthorized" };

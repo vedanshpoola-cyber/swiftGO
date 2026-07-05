@@ -11,6 +11,7 @@ export type Database = {
           avatar_url: string | null;
           phone: string | null;
           role: "user" | "admin";
+          password_hash: string | null;
           created_at: string;
           updated_at: string;
         };
@@ -21,6 +22,7 @@ export type Database = {
           avatar_url?: string | null;
           phone?: string | null;
           role?: "user" | "admin";
+          password_hash?: string | null;
           created_at?: string;
           updated_at?: string;
         };
